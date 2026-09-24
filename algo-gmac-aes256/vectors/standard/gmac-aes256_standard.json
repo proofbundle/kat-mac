@@ -1,0 +1,30 @@
+{
+  "algorithm": "GMAC-AES256",
+  "family": "GMAC",
+  "specification": "NIST SP 800-38D",
+  "digestLength": 16,
+  "blockSize": 16,
+  "testVectors": [
+    {
+      "id": "EMPTY_AAD",
+      "key": "00000000000000000000000000000000",
+      "iv": "000000000000000000000000",
+      "aad": "",
+      "description": "Empty AAD"
+    },
+    {
+      "id": "ONE_BLOCK_AAD",
+      "key": "00000000000000000000000000000000",
+      "iv": "000000000000000000000000",
+      "aad": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "description": "One block AAD"
+    },
+    {
+      "id": "NIST_TC1",
+      "key": "00000000000000000000000000000000",
+      "iv": "000000000000000000000000",
+      "aad": "",
+      "description": "NIST GCM test case"
+    }
+  ]
+}

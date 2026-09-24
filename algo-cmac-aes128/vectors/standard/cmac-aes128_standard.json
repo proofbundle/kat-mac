@@ -1,0 +1,39 @@
+{
+  "algorithm": "CMAC-AES128",
+  "family": "CMAC",
+  "specification": "RFC 4493",
+  "digestLength": 16,
+  "blockSize": 16,
+  "testVectors": [
+    {
+      "id": "EMPTY",
+      "key": "00000000000000000000000000000000",
+      "message": "",
+      "description": "Empty message"
+    },
+    {
+      "id": "ONE_BLOCK",
+      "key": "00000000000000000000000000000000",
+      "message": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "description": "Exactly one block"
+    },
+    {
+      "id": "TWO_BLOCKS",
+      "key": "00000000000000000000000000000000",
+      "message": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "description": "Exactly two blocks"
+    },
+    {
+      "id": "PARTIAL",
+      "key": "00000000000000000000000000000000",
+      "message": "aaaaaaaaaaaaaaaaaaaa",
+      "description": "Partial block"
+    },
+    {
+      "id": "RFC_VECTORS",
+      "key": "2b7e151628aed2a6abf7158809cf4f3c",
+      "message": "6bc1bee22e409f96e93d7e117393172a",
+      "description": "NIST test vector"
+    }
+  ]
+}

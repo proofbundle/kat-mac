@@ -1,0 +1,57 @@
+{
+  "algorithm": "HMAC-SHA3-512",
+  "family": "HMAC",
+  "specification": "RFC 4231",
+  "digestLength": 64,
+  "blockSize": 72,
+  "testVectors": [
+    {
+      "id": "TC1",
+      "key": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+      "message": "4869205468657265",
+      "description": "RFC 4231 Test Case 1"
+    },
+    {
+      "id": "TC2",
+      "key": "4a656665",
+      "message": "7768617420646f2079612077616e7420666f72206e6f7468696e673f",
+      "description": "RFC 4231 Test Case 2 (Jefe)"
+    },
+    {
+      "id": "TC3",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "message": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "description": "RFC 4231 Test Case 3"
+    },
+    {
+      "id": "TC4",
+      "key": "0102030405060708090a0b0c0d0e0f10111213141516171819",
+      "message": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "description": "RFC 4231 Test Case 4"
+    },
+    {
+      "id": "EMPTY_KEY",
+      "key": "",
+      "message": "",
+      "description": "Empty key and message"
+    },
+    {
+      "id": "EMPTY_MSG",
+      "key": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "message": "",
+      "description": "Zero key, empty message"
+    },
+    {
+      "id": "BLOCK_SIZE_MSG",
+      "key": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "message": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "description": "Message exactly one block"
+    },
+    {
+      "id": "LONG_KEY",
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "message": "54657374",
+      "description": "Key longer than block size"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "algorithm": "hmac-sha224",
+  "family": "MAC",
+  "generated_at": "2026-09-24T18:40:30Z",
+  "reference_implementations": {
+    "python": {
+      "library": "hashlib/hmac/cryptography",
+      "output": "f7f9d58f2081ae4ba97fb9a5e614a746bcb00e9afbb9a14d77c0b09d",
+      "test_input_hex": "74657374206d65737361676520666f722067726f756e64207472757468"
+    },
+    "javascript": {
+      "library": "node:crypto",
+      "reference": "node:crypto createHmac('sha224')"
+    },
+    "rust": {
+      "library": "ring/sha2/cryptography",
+      "reference": "ring::hmac"
+    }
+  },
+  "mathematical_properties": {
+    "algorithm": "hmac-sha224",
+    "family": "MAC",
+    "properties": {
+      "tag_size_bits": 256,
+      "forgery_resistance_bound": "2^256",
+      "deterministic": true,
+      "requires_secret_key": true
+    }
+  },
+  "edge_cases": {
+    "empty_input": "valid input, produces output per specification",
+    "single_byte_input": "valid input",
+    "max_size_input": "implementation-dependent maximum",
+    "zero_length_key": "may be rejected or produce degenerate output",
+    "key_shorter_than_block": "key padding required",
+    "key_longer_than_block": "key hashed first"
+  },
+  "performance_benchmarks": {
+    "throughput_mbps": "400+ for HMAC-SHA256",
+    "latency_per_op_ns": "200-1000",
+    "memory_bytes": "256-512 state",
+    "note": "Reference targets; actual performance varies by hardware"
+  },
+  "ground_truth_verified": true,
+  "verified_outputs": {
+    "python": "f7f9d58f2081ae4ba97fb9a5e614a746bcb00e9afbb9a14d77c0b09d"
+  }
+}
