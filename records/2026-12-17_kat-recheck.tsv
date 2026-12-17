@@ -1,0 +1,14 @@
+folder	family	result	stored_first_8_bytes	recomputed_first_8_bytes	openssl_command
+algo-hmac-blake2b256	MAC	not_rechecked			
+algo-hmac-blake2b512	MAC	match	1f24da7cc7805cdb	1f24da7cc7805cdb	openssl mac -digest blake2b512 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-blake2s256	MAC	match	d33def3419c1c301	d33def3419c1c301	openssl mac -digest blake2s256 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-md5	MAC	match	f4f53b578a62f526	f4f53b578a62f526	openssl mac -digest md5 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha1	MAC	match	f52e11f9d56242c9	f52e11f9d56242c9	openssl mac -digest sha1 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha224	MAC	match	f7f9d58f2081ae4b	f7f9d58f2081ae4b	openssl mac -digest sha224 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha256	MAC	match	940eb12b7c0b78e2	940eb12b7c0b78e2	openssl mac -digest sha256 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha3-224	MAC	match	6c369cecc6d62a87	6c369cecc6d62a87	openssl mac -digest sha3-224 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha3-256	MAC	match	2f109d0fac4afda3	2f109d0fac4afda3	openssl mac -digest sha3-256 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha3-384	MAC	match	e80e169ea98f8c5d	e80e169ea98f8c5d	openssl mac -digest sha3-384 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha3-512	MAC	match	c9ad7051070ee0a6	c9ad7051070ee0a6	openssl mac -digest sha3-512 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha384	MAC	match	cb934e205d5fa687	cb934e205d5fa687	openssl mac -digest sha384 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
+algo-hmac-sha512	MAC	match	34df19768f11e168	34df19768f11e168	openssl mac -digest sha512 -macopt hexkey:0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b HMAC
